@@ -1,0 +1,48 @@
+{
+  "repository": "https://github.com/google/fonts",
+  "revision": "45e3d5269e4a17d823f6d84470bc084dc5ae46f6",
+  "files": [
+    {
+      "file": "anton-Anton-Regular.ttf",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/45e3d5269e4a17d823f6d84470bc084dc5ae46f6/ofl/anton/Anton-Regular.ttf",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "bytes": 170812,
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "file": "anton-OFL.txt",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/45e3d5269e4a17d823f6d84470bc084dc5ae46f6/ofl/anton/OFL.txt",
+      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+      "bytes": 4484,
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "file": "bricolagegrotesque-BricolageGrotesque[opsz,wdth,wght].ttf",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/45e3d5269e4a17d823f6d84470bc084dc5ae46f6/ofl/bricolagegrotesque/BricolageGrotesque%5Bopsz%2Cwdth%2Cwght%5D.ttf",
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682",
+      "bytes": 408496,
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "file": "bricolagegrotesque-OFL.txt",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/45e3d5269e4a17d823f6d84470bc084dc5ae46f6/ofl/bricolagegrotesque/OFL.txt",
+      "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba",
+      "bytes": 4403,
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "file": "unbounded-OFL.txt",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/45e3d5269e4a17d823f6d84470bc084dc5ae46f6/ofl/unbounded/OFL.txt",
+      "sha256": "31e5d4e83955e7103c34570dd49b0570ef490800bd65b42923c0dd02445263b3",
+      "bytes": 4392,
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "file": "unbounded-Unbounded[wght].ttf",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/45e3d5269e4a17d823f6d84470bc084dc5ae46f6/ofl/unbounded/Unbounded%5Bwght%5D.ttf",
+      "sha256": "323b511be380c8d474ef030686b71aedde501f8d9cd46da558b7c40454372c3f",
+      "bytes": 778272,
+      "license": "SIL Open Font License 1.1"
+    }
+  ]
+}

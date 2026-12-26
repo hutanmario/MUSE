@@ -1,0 +1,203 @@
+{
+  "bank_id": "muse-audiovisual-v1",
+  "language": "en",
+  "created_before_inference": true,
+  "association_status": "Curatorial hypotheses authored for this project; not objective emotion labels or human evaluation judgments.",
+  "top_n": 3,
+  "temperature": 0.07,
+  "weak_margin_threshold": 0.01,
+  "entries": [
+    {
+      "id": "rain",
+      "sound": "The sound of rain falling on a roof.",
+      "visual": "A painting of rain over a village with wet streets.",
+      "association": "literal"
+    },
+    {
+      "id": "storm",
+      "sound": "The sound of a thunderstorm with heavy rain.",
+      "visual": "A dramatic painting of a stormy sky and dark clouds.",
+      "association": "literal"
+    },
+    {
+      "id": "waves",
+      "sound": "The sound of sea waves breaking on a beach.",
+      "visual": "A painting of the sea, crashing waves, and a coastal shore.",
+      "association": "literal"
+    },
+    {
+      "id": "river",
+      "sound": "The sound of flowing river water.",
+      "visual": "A landscape painting of a river flowing through the countryside.",
+      "association": "literal"
+    },
+    {
+      "id": "birds",
+      "sound": "The sound of birds chirping outdoors.",
+      "visual": "A painting of birds among trees and flowers in a garden.",
+      "association": "literal"
+    },
+    {
+      "id": "forest",
+      "sound": "The sounds of a quiet forest with birds and rustling leaves.",
+      "visual": "A peaceful landscape painting of a green forest.",
+      "association": "literal"
+    },
+    {
+      "id": "wind",
+      "sound": "The sound of wind blowing through trees.",
+      "visual": "A painting of windswept trees under a wide sky.",
+      "association": "literal"
+    },
+    {
+      "id": "fire",
+      "sound": "The sound of a crackling fire.",
+      "visual": "A warm painting of a fire, glowing embers, and an evening interior.",
+      "association": "literal"
+    },
+    {
+      "id": "traffic",
+      "sound": "The sound of busy city traffic.",
+      "visual": "A painting of a busy city street with buildings and people.",
+      "association": "literal"
+    },
+    {
+      "id": "train",
+      "sound": "The sound of a train moving along railway tracks.",
+      "visual": "A painting of a railway station and an industrial landscape.",
+      "association": "literal"
+    },
+    {
+      "id": "machine",
+      "sound": "The sound of loud mechanical machinery.",
+      "visual": "An industrial painting of machines, metal, and factories.",
+      "association": "literal"
+    },
+    {
+      "id": "bells",
+      "sound": "The sound of church bells ringing.",
+      "visual": "A painting of a church tower in an old town.",
+      "association": "literal"
+    },
+    {
+      "id": "clock",
+      "sound": "The sound of a ticking clock.",
+      "visual": "A still life painting of a clock in a quiet interior.",
+      "association": "literal"
+    },
+    {
+      "id": "steps",
+      "sound": "The sound of footsteps on a path.",
+      "visual": "A painting of a person walking along a path.",
+      "association": "literal"
+    },
+    {
+      "id": "crowd",
+      "sound": "The sound of a crowd of people talking.",
+      "visual": "A painting of a lively gathering, market, or crowded street.",
+      "association": "literal"
+    },
+    {
+      "id": "piano_calm",
+      "sound": "Soft slow music played on a solo piano.",
+      "visual": "A quiet intimate painting with soft light and delicate colours.",
+      "association": "evocative"
+    },
+    {
+      "id": "piano_bright",
+      "sound": "Bright cheerful piano music with a lively rhythm.",
+      "visual": "A lively painting with warm bright colours and playful scenes.",
+      "association": "evocative"
+    },
+    {
+      "id": "strings_slow",
+      "sound": "Slow expressive orchestral string music.",
+      "visual": "A contemplative romantic painting with gentle light and flowing forms.",
+      "association": "evocative"
+    },
+    {
+      "id": "orchestra_fast",
+      "sound": "Fast dramatic classical orchestral music.",
+      "visual": "A dramatic painting with movement, contrasting light, and large gestures.",
+      "association": "evocative"
+    },
+    {
+      "id": "violin",
+      "sound": "Music played on a solo violin.",
+      "visual": "A portrait or intimate painting of a musician with a violin.",
+      "association": "literal+evocative"
+    },
+    {
+      "id": "trumpet",
+      "sound": "A short melody played on a solo trumpet.",
+      "visual": "A painting of a musician with a brass instrument.",
+      "association": "literal"
+    },
+    {
+      "id": "jazz",
+      "sound": "Jazz music with vibraphone, piano, and bass.",
+      "visual": "A stylish lively painting of musicians or an intimate evening interior.",
+      "association": "evocative"
+    },
+    {
+      "id": "drums",
+      "sound": "Fast rhythmic music with drums and percussion.",
+      "visual": "A painting with energetic movement, dancers, and bold repeated forms.",
+      "association": "evocative"
+    },
+    {
+      "id": "guitar_acoustic",
+      "sound": "Quiet acoustic guitar music.",
+      "visual": "A warm rustic painting of a quiet countryside scene.",
+      "association": "evocative"
+    },
+    {
+      "id": "guitar_rock",
+      "sound": "Loud energetic rock music with electric guitars.",
+      "visual": "A bold dramatic painting with intense colours and powerful movement.",
+      "association": "evocative"
+    },
+    {
+      "id": "electronic",
+      "sound": "Electronic dance music with a strong beat.",
+      "visual": "A geometric abstract painting with bright contrasting colours.",
+      "association": "evocative"
+    },
+    {
+      "id": "ambient",
+      "sound": "Soft ambient instrumental music with sustained tones.",
+      "visual": "A minimal atmospheric landscape painting with mist and open space.",
+      "association": "evocative"
+    },
+    {
+      "id": "choir",
+      "sound": "A choir singing in a large reverberant hall.",
+      "visual": "A painting of a cathedral interior or a solemn gathering.",
+      "association": "evocative"
+    },
+    {
+      "id": "song",
+      "sound": "A person singing accompanied by acoustic instruments.",
+      "visual": "An intimate painting of a singer or a small gathering of people.",
+      "association": "literal+evocative"
+    },
+    {
+      "id": "march",
+      "sound": "A rhythmic military brass band march.",
+      "visual": "A historical painting of a procession or a ceremonial public scene.",
+      "association": "evocative"
+    },
+    {
+      "id": "dance",
+      "sound": "Traditional folk dance music.",
+      "visual": "A painting of people dancing at a village festival.",
+      "association": "evocative"
+    },
+    {
+      "id": "lullaby",
+      "sound": "A soft gentle musical lullaby.",
+      "visual": "A tender intimate painting of a mother and child in soft light.",
+      "association": "evocative"
+    }
+  ]
+}

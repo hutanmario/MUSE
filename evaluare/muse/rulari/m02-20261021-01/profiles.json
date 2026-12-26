@@ -1,0 +1,178 @@
+{
+  "profile_id": "muse-m02-cpu-v1",
+  "created_at": "2026-10-20T21:58:31.848109+00:00",
+  "corpus_id": "cma-20261021-v1",
+  "corpus_manifest_sha256": "0527599d35707113977612bc0b1f81f0af652fd4ebe16e0e179818c6d9a5498c",
+  "pilot_manifest_sha256": "64a1a418be8bc9382905aae7ba74bfa901710b5741b4d73ccd53cf191bccc10e",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "open-clip-torch": "2.29.0",
+    "Pillow": "11.0.0",
+    "numpy": "2.0.2",
+    "scipy": "1.14.1",
+    "transformers": "4.46.3",
+    "huggingface-hub": "0.26.5",
+    "tokenizers": "0.20.3",
+    "soundfile": "0.12.1",
+    "psutil": "6.1.0"
+  },
+  "threads": 2,
+  "device": "cpu",
+  "precision": "float32",
+  "clip": {
+    "space": "openclip:ViT-B-32:laion2b_s34b_b79k:1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "dimension": 512,
+    "normalisation": "L2",
+    "model": "ViT-B-32",
+    "weights": "laion2b_s34b_b79k",
+    "weight_sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6",
+    "adapter_sha256": "52d02b9bd7c440d9b00bed07f367e4b31f73820e4bc5657f00a5ce0f9e180cb5",
+    "preprocessing": "Compose(\n    Resize(size=224, interpolation=bicubic, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    <function _convert_to_rgb at 0x79cdb3490b80>\n    ToTensor()\n    Normalize(mean=(0.48145466, 0.4578275, 0.40821073), std=(0.26862954, 0.26130258, 0.27577711))\n)",
+    "tokenizer": "OpenCLIP SimpleTokenizer, context length 77, bundled BPE file",
+    "media": "cma-web-original-v1; EXIF transpose RGB → OpenCLIP preprocessing"
+  },
+  "hsv": {
+    "dimension": 128,
+    "bins": [
+      8,
+      4,
+      4
+    ],
+    "normalisation": "L1",
+    "source_sha256": "bce94d553ea026759b652915b7fcc55a118a4d99c60b45ffc3369d9212d1f3a9",
+    "media": "same oriented RGB input/crop as CLIP before model resize/center crop"
+  },
+  "clap": {
+    "space": "clap:htsat-unfused:8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+    "dimension": 512,
+    "normalisation": "L2",
+    "source_manifest": {
+      "repo": "laion/clap-htsat-unfused",
+      "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "file": "config.json",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/config.json",
+          "sha256": "9efb9557bc804f2ca6e394486af2e45dfed0b18554909735a99c6220b84e4288",
+          "bytes": 5390
+        },
+        {
+          "file": "preprocessor_config.json",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/preprocessor_config.json",
+          "sha256": "9739f58296aa6f9ac18008fd0150fb2649bc554985fbde86d0a4041c882ac753",
+          "bytes": 541
+        },
+        {
+          "file": "tokenizer.json",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/tokenizer.json",
+          "sha256": "77ef92283d67f0d97e1454909a964afcbfa2019f0fb9f18f8e88d5c25c3ba729",
+          "bytes": 2108746
+        },
+        {
+          "file": "tokenizer_config.json",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/tokenizer_config.json",
+          "sha256": "377f91458f7729a4574a84c77bdce67dbc3c58c1a345a29bbf8c4eb1307948a3",
+          "bytes": 384
+        },
+        {
+          "file": "special_tokens_map.json",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/special_tokens_map.json",
+          "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+          "bytes": 280
+        },
+        {
+          "file": "merges.txt",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/merges.txt",
+          "sha256": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862",
+          "bytes": 456356
+        },
+        {
+          "file": "vocab.json",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/vocab.json",
+          "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+          "bytes": 798293
+        },
+        {
+          "file": "pytorch_model.bin",
+          "url": "https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a/pytorch_model.bin",
+          "sha256": "1cd3c601bc4afe0fa87be3de4c13dd2cfadd249fac1e29acf74a9b296c3219bb",
+          "bytes": 614525833
+        }
+      ]
+    },
+    "processor": {
+      "processor_class": "ClapProcessor"
+    },
+    "feature_extractor": {
+      "feature_size": 64,
+      "sampling_rate": 48000,
+      "padding_value": 0.0,
+      "padding_side": "right",
+      "return_attention_mask": false,
+      "_processor_class": "ClapProcessor",
+      "chunk_length_s": 10,
+      "feature_extractor_type": "ClapFeatureExtractor",
+      "n_fft": 1024,
+      "nb_frequency_bins": 513,
+      "nb_max_frames": 1000,
+      "nb_max_samples": 480000,
+      "top_db": null,
+      "truncation": "rand_trunc",
+      "padding": "repeatpad",
+      "fft_window_size": 1024,
+      "hop_length": 480,
+      "max_length_s": 10,
+      "frequency_min": 50,
+      "frequency_max": 14000
+    },
+    "tokenizer_class": "RobertaTokenizerFast",
+    "prepared_audio": "mono arithmetic mean; scipy resample_poly → 48kHz; exactly 480000 samples; explicit zero pad; no random crop needed",
+    "silence_rms_threshold": 1e-06
+  },
+  "bridge": {
+    "bank_id": "muse-audiovisual-v1",
+    "bank_sha256": "dc7676dfd8f118604f0d0e71edfa241c5f911138845205b3cc9aa4fe28156e34",
+    "top_n": 3,
+    "temperature": 0.07,
+    "weak_margin_threshold": 0.01,
+    "weights": "exp((cos-max)/temperature), normalize among top_n; mixing weights, not probabilities",
+    "query": "weighted sum of selected visual texts encoded in CLIP, then L2 normalization"
+  },
+  "image_input": {
+    "max_bytes": 10485760,
+    "max_pixels": 24000000,
+    "formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "alpha_background": "white",
+    "crop": "manual integer xyxy after EXIF; no clamping"
+  },
+  "audio_input": {
+    "formats": [
+      "WAV",
+      "MP3"
+    ],
+    "max_bytes": 20971520,
+    "upload_duration_s": [
+      5,
+      30
+    ],
+    "selected_duration_s": [
+      0.1,
+      10
+    ],
+    "padding": "zeros to 10 seconds"
+  },
+  "scoring": {
+    "clip": "(1+cosine)/2",
+    "hsv": "1-L1/2",
+    "image": "(1-alpha)*CLIP + alpha*HSV",
+    "audio": "(1-beta)*image + beta*audio_CLIP",
+    "tie_break": "artwork_id ascending"
+  },
+  "seed": 20261021,
+  "selection_status": "Development pilot; freeze before final evaluation; no claim of optimal alpha or audio mappings"
+}
